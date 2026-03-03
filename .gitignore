@@ -1,0 +1,13 @@
+# Project artifacts
+code/light/Result/
+
+# Python caches/bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Notebooks
+*.ipynb
